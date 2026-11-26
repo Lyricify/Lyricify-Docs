@@ -236,6 +236,7 @@ export default defineConfig({
 								'lyricify-fusion/app-faq/netease-cloud-music',
 								'lyricify-fusion/app-faq/kugou-music',
 								'lyricify-fusion/app-faq/potplayer',
+								'lyricify-fusion/app-faq/foobar-2000',
 							],
 						},
 						'lyricify-fusion/terms',
