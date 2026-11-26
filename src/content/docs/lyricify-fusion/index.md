@@ -25,6 +25,7 @@ Lyricify Fusion 适用于已接入 SMTC 的播放器和媒体应用，提供灵�
 - [网易云音乐](./app-faq/netease-cloud-music/)
 - [酷狗音乐](./app-faq/kugou-music/)
 - [PotPlayer](./app-faq/potplayer/)
+- [Foobar 2000](./app-faq/foobar-2000/)
 
 ## 名称说明
 **注意：** 如需反馈或提问，对于 Lyricify 功能，请使用[官方认定的正确的名称](./terms/)来描述。
